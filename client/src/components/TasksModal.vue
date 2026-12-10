@@ -452,15 +452,15 @@ label {
 }
 
 .task-item.priority-high {
-  border-left: 4px solid #dc2626;
+  border-color: #fca5a5;
 }
 
 .task-item.priority-medium {
-  border-left: 4px solid #f59e0b;
+  border-color: #fcd34d;
 }
 
 .task-item.priority-low {
-  border-left: 4px solid #2563eb;
+  border-color: #93c5fd;
 }
 
 .task-item.completed {

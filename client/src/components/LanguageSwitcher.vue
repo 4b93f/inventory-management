@@ -2,6 +2,8 @@
   <div class="language-switcher">
     <button
       class="language-button"
+      :aria-label="localeName"
+      :title="localeName"
       @click="toggleDropdown"
       @blur="handleBlur"
     >

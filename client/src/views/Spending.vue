@@ -551,15 +551,15 @@ export default {
 }
 
 .revenue-card {
-  border-left: 4px solid #0f172a;
+  border-color: #94a3b8;
 }
 
 .cost-card {
-  border-left: 4px solid #ef4444;
+  border-color: #fca5a5;
 }
 
 .profit-card {
-  border-left: 4px solid #3b82f6;
+  border-color: #93c5fd;
 }
 
 .stat-meta {
