@@ -244,15 +244,15 @@ export default {
 }
 
 .increasing-card {
-  border-left: 4px solid #10b981;
+  border-color: #6ee7b7;
 }
 
 .stable-card {
-  border-left: 4px solid #3b82f6;
+  border-color: #93c5fd;
 }
 
 .decreasing-card {
-  border-left: 4px solid #ef4444;
+  border-color: #fca5a5;
 }
 
 .trend-header {

@@ -2,6 +2,8 @@
   <div class="profile-menu">
     <button
       class="profile-button"
+      :aria-label="currentUser.name"
+      :title="currentUser.name"
       @click="toggleDropdown"
       @blur="handleBlur"
     >
