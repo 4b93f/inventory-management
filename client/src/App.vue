@@ -125,7 +125,7 @@ export default {
       { to: '/orders', label: t('nav.orders'), icon: ICONS.orders },
       { to: '/spending', label: t('nav.finance'), icon: ICONS.finance },
       { to: '/demand', label: t('nav.demandForecast'), icon: ICONS.demand },
-      { to: '/reports', label: 'Reports', icon: ICONS.reports }
+      { to: '/reports', label: t('nav.reports'), icon: ICONS.reports }
     ])
 
     const toggleSidebar = () => {
